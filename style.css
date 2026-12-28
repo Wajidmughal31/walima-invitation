@@ -1,0 +1,405 @@
+
+:root {
+  --green: #10251e;
+  --green-light: #19372b;
+  --gold: #d8b46b;
+  --cream: #f8f1e4;
+  --muted: #d7cbb6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse at 50% 25%, #244435 0%, #142b22 48%, #0a1913 100%);
+  font-family: "Cormorant Garamond", serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 12px;
+  border: 1px solid rgba(216,180,107,.38);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 30px;
+  position: fixed;
+  opacity: .65;
+}
+
+.ornament-top {
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.topbar {
+  width: min(100%, 850px);
+  margin: auto;
+  padding: 30px 28px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-family: "Amiri", serif;
+  color: var(--gold);
+  font-size: 21px;
+}
+
+.music-button {
+  background: transparent;
+  border: 1px solid rgba(216,180,107,.6);
+  color: var(--cream);
+  padding: 9px 14px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.music-button:hover,
+.music-button.playing {
+  background: rgba(216,180,107,.15);
+}
+
+.invitation {
+  width: min(92%, 680px);
+  margin: 22px auto;
+  padding: 18px;
+  border: 1px solid rgba(216,180,107,.45);
+  outline: 1px solid rgba(216,180,107,.12);
+  outline-offset: 6px;
+  background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(0,0,0,.08));
+  box-shadow: 0 25px 80px rgba(0,0,0,.28);
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 3px 0 20px;
+  border-bottom: 1px solid rgba(216,180,107,.2);
+}
+
+.tab {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 16px;
+  padding: 9px 13px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.tab.active {
+  color: var(--gold);
+  border-color: rgba(216,180,107,.55);
+  background: rgba(216,180,107,.08);
+}
+
+.page {
+  display: none;
+  min-height: 570px;
+  animation: reveal .55s ease both;
+}
+
+.page.active {
+  display: block;
+}
+
+.page-content {
+  padding: 45px 25px 35px;
+}
+
+.cover {
+  padding-top: 75px;
+}
+
+.small-heading {
+  font-family: "Amiri", serif;
+  font-size: 23px;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  margin: 18px 0;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 11vw, 76px);
+  line-height: 1.04;
+  font-weight: 500;
+  margin: 20px 0;
+  color: var(--cream);
+}
+
+h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.gold-line {
+  height: 1px;
+  width: 180px;
+  margin: 20px auto;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.gold-line.short {
+  width: 90px;
+}
+
+.intro,
+.message {
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.groom-name {
+  font-family: "Playfair Display", serif;
+  color: var(--gold);
+  font-weight: 500;
+  font-size: clamp(28px, 7vw, 39px);
+  margin: 17px 0;
+}
+
+.flower {
+  font-size: 38px;
+  color: var(--gold);
+  margin: 20px;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  color: var(--green);
+  background: var(--gold);
+  padding: 13px 23px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+  background: transparent;
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.primary-button span {
+  margin-left: 12px;
+}
+
+.hint {
+  color: #b9ad98;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--cream);
+  margin: 15px 0;
+}
+
+.family-box {
+  border-top: 1px solid rgba(216,180,107,.25);
+  border-bottom: 1px solid rgba(216,180,107,.25);
+  padding: 18px;
+  margin: 25px auto;
+  display: grid;
+  gap: 8px;
+}
+
+.family-box span {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.family-box strong {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.detail {
+  padding: 17px 10px;
+  border-bottom: 1px solid rgba(216,180,107,.2);
+}
+
+.detail-icon {
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.detail-label {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  letter-spacing: 2px;
+  font-size: 10px;
+  margin: 8px;
+}
+
+.detail-value {
+  color: var(--cream);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 27px 0;
+}
+
+.secondary-button {
+  background: transparent;
+  color: var(--gold);
+  font-size: 11px;
+  padding: 13px 17px;
+}
+
+.countdown-box {
+  border: 1px solid rgba(216,180,107,.3);
+  padding: 12px;
+  margin-top: 25px;
+}
+
+.countdown {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+
+.closing {
+  font-size: 19px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.jazak {
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  font-size: 25px;
+}
+
+.signature {
+  color: var(--cream);
+  font-size: 18px;
+}
+
+.page-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(216,180,107,.2);
+  padding: 16px 3px 2px;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+}
+
+.nav-arrow {
+  border: 0;
+  background: transparent;
+  color: var(--gold);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.nav-arrow:disabled {
+  opacity: .25;
+  cursor: default;
+}
+
+footer {
+  color: rgba(216,180,107,.6);
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 3px;
+  padding: 10px 0 35px;
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    padding: 27px 25px 10px;
+  }
+
+  .invitation {
+    width: 88%;
+    padding: 10px;
+    margin-top: 15px;
+  }
+
+  .tab {
+    font-size: 13px;
+    padding: 8px 9px;
+  }
+
+  .page {
+    min-height: 550px;
+  }
+
+  .page-content {
+    padding: 35px 13px 25px;
+  }
+
+  .cover {
+    padding-top: 65px;
+  }
+
+  .message {
+    font-size: 18px;
+  }
+
+  .detail-value {
+    font-size: 20px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 15px;
+  }
+}
