@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4e0710">
+<meta name="description" content="You are warmly invited to the Walima of Ubaid ur Rehman.">
+<title>Ubaid ur Rehman · Walima</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+@property --draw { syntax:"<angle>"; inherits:false; initial-value:0deg; }
+:root{--wine:#4e0710;--red:#7d0f1c;--red2:#991b2b;--gold:#d8b36a;--gold2:#f3dca0;--cream:#f6e7c8;--muted:#e6cda0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--wine);scroll-padding-top:12px}
+body{min-height:100%;color:var(--gold);font:19px/1.55 "Cormorant Garamond",Georgia,serif;background:radial-gradient(ellipse at 50% 0%,#8d1727 0%,var(--wine) 70%) fixed;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden;height:100vh}
+.script{font-family:"Great Vibes","Brush Script MT",cursive;font-weight:400}
+.caps{font-family:Cinzel,Georgia,serif;letter-spacing:.08em}
+.ar{font-family:Amiri,serif;direction:rtl}
+.goldtext{background:linear-gradient(100deg,#a8823d,var(--gold),#fff1c4,var(--gold),#a8823d);background-size:220% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+/* Opening gate */
+#cover{position:fixed;inset:0;z-index:50;perspective:1800px;transition:visibility 0s 2.6s}
+#cover.open{visibility:hidden}
+.door{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;background-color:var(--red);background-image:radial-gradient(ellipse at 50% 40%,#a21e30,var(--red) 58%,var(--wine));transition:transform 1.9s cubic-bezier(.6,0,.2,1) .25s;box-shadow:0 0 40px #0008}
+.door.left{left:0;transform-origin:left center;border-right:1px solid #d8b36a88}
+.door.right{right:0;transform-origin:right center;border-left:1px solid #d8b36a88}
+#cover.open .door.left{transform:rotateY(-105deg)}
+#cover.open .door.right{transform:rotateY(105deg)}
+.door:before,.door:after{content:"";position:absolute;inset:14px;border:1px dashed var(--gold);pointer-events:none}
+.door:after{inset:21px;border-style:solid;border-color:#d8b36a88}
+.corner{position:absolute;color:var(--gold);font-size:clamp(70px,18vw,170px);line-height:1;opacity:.7}
+.corner.tl{top:8px;left:8px}.corner.tr{top:8px;right:8px;transform:scaleX(-1)}
+.corner.bl{bottom:8px;left:8px;transform:scaleY(-1)}.corner.br{bottom:8px;right:8px;transform:scale(-1)}
+.cover-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .5s}
+#cover.open .cover-face{opacity:0}
+.arch{width:min(80vw,360px);padding:3.5rem 1.2rem 2.6rem;border:1px solid var(--gold);border-radius:190px 190px 5px 5px;outline:1px solid #d8b36a77;outline-offset:7px;background:#4e071099;box-shadow:inset 0 0 40px #0002}
+.arch .ar{font-size:1.2rem;color:var(--gold2)}
+.arch .wedding{font-size:clamp(2.4rem,10vw,3.2rem);line-height:1.15;margin:.8rem 0 .4rem}
+.arch .person{font-size:clamp(2.2rem,9vw,2.8rem);line-height:1.15;color:var(--gold2)}
+.arch .when{font:500 .76rem Cinzel,serif;letter-spacing:.12em;margin-top:1.2rem}
+.seal{position:relative;margin-top:-35px;width:82px;height:82px;border:0;border-radius:50%;z-index:2;cursor:pointer;color:var(--wine);font:2rem "Great Vibes",cursive;background:radial-gradient(circle at 34% 28%,#f4d995,#c99d4e 55%,#8a6424);box-shadow:0 3px 0 #6b4e1c,0 10px 22px #0008,inset 0 0 0 5px #fff5}
+.seal:before,.seal:after{content:"";position:absolute;inset:-8px;border:1px solid var(--gold);border-radius:50%;animation:ring 2.2s ease-out infinite}
+.seal:after{animation-delay:1.1s}
+@keyframes ring{to{transform:scale(1.65);opacity:0}}
+.tap{margin-top:1.5rem;border:0;border-radius:999px;padding:.9rem 1.7rem;background:linear-gradient(#f3dca0,#c99d4e);color:var(--wine);font:600 .8rem Cinzel,serif;letter-spacing:.12em;cursor:pointer;box-shadow:0 12px 22px #0006;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(-5px)}}
+.soundnote{margin-top:.8rem;font-style:italic;font-size:.95rem}
+/* Main invitation sheets */
+main{width:min(100%,590px);margin:0 auto;padding:2rem 14px 5rem;position:relative;z-index:1}
+.sheet{position:relative;margin:0 auto 1.4rem;padding:3.2rem 1.65rem;text-align:center;border-radius:2px;background:radial-gradient(ellipse at 50% 20%,var(--red2),var(--red) 55%,var(--wine));box-shadow:0 18px 40px -18px #000b;overflow:hidden}
+.sheet:before{content:"";position:absolute;inset:12px;border:1.3px dashed var(--gold);pointer-events:none;mask:conic-gradient(from 0deg,#000 var(--draw),transparent 0);transition:--draw 2.2s ease}
+.sheet:after{content:"";position:absolute;inset:18px;border:.6px solid #d8b36a77;pointer-events:none}
+.sheet.in:before{--draw:360deg}
+.sheet>*{position:relative;z-index:1}
+.flor{display:block;width:150px;height:46px;margin:0 auto 1rem}
+.flor.bottom{transform:scaleY(-1);margin:1.4rem auto 0}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .95s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.28s}.d3{transition-delay:.44s}.d4{transition-delay:.6s}.d5{transition-delay:.76s}.d6{transition-delay:.92s}
+.bism{font-size:clamp(1.45rem,6vw,1.9rem);color:var(--gold2);line-height:1.7}
+.kicker{font-size:.78rem;letter-spacing:.2em;margin-top:1.2rem}
+.title{font-size:clamp(2.7rem,11vw,3.7rem);line-height:1.12;margin-top:.5rem}
+.name{font-size:clamp(3.1rem,13vw,4.3rem);line-height:1.12;margin-top:1rem;color:var(--gold2)}
+.amp{font-size:2.6rem;line-height:1;margin:.2rem 0}
+.rings{width:76px;margin:1rem auto 0}
+.scrollcue{display:flex;flex-direction:column;align-items:center;gap:.3rem;margin:1.6rem auto 0;text-decoration:none;color:var(--gold);font:500 .72rem Cinzel,serif;letter-spacing:.13em}
+.scrollcue svg{width:22px;height:22px;animation:down 1.5s ease-in-out infinite}
+@keyframes down{50%{transform:translateY(7px)}}
+.event-title{font-size:clamp(2.5rem,10vw,3.4rem);line-height:1.12}
+.insha{font-size:1.45rem;color:var(--gold2);margin:.2rem 0 1.2rem}
+.date{display:flex;align-items:center;justify-content:center;gap:.65rem;color:var(--gold2);font-family:Cinzel,serif}
+.date .side{font-size:.85rem;letter-spacing:.06em;padding:.35rem 0;border-block:1px solid var(--gold);min-width:6rem}
+.date .day{font-size:3.4rem;line-height:1;padding:0 .7rem;border-inline:1px solid var(--gold)}
+.time{margin-top:1.2rem;font:500 1rem Cinzel,serif;letter-spacing:.08em}
+.venue{font:500 clamp(1.1rem,5vw,1.35rem) Cinzel,serif;letter-spacing:.04em;margin-top:1.4rem;color:var(--gold2)}
+.address{font:400 .82rem Cinzel,serif;letter-spacing:.04em;margin-top:.45rem;color:var(--muted)}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.75rem 1.15rem;border-radius:999px;text-decoration:none;font:600 .72rem Cinzel,serif;letter-spacing:.07em;background:linear-gradient(#f3dca0,#c99d4e);color:var(--wine);border:1px solid var(--gold);transition:transform .2s,box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 18px -10px #000}
+.btn.outline{background:transparent;color:var(--gold2)}
+.count-label{margin-top:.4rem;font:500 .76rem Cinzel,serif;letter-spacing:.15em}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-top:1.3rem}
+.count div{padding:.65rem 0;border:1px solid #d8b36a88;border-radius:3px;background:#4e071077}
+.count strong{display:block;font:500 1.55rem Cinzel,serif;font-variant-numeric:tabular-nums;color:var(--gold2)}
+.count small{font-style:italic;font-size:.85rem}
+.closing{font-style:italic;font-size:1.35rem;line-height:1.5;color:var(--cream);max-width:25ch;margin:1.8rem auto 0}
+.jazak{font-size:2rem;margin-top:1rem;color:var(--gold2)}
+.foot{font-size:1.5rem;color:var(--gold2);margin-top:1.5rem}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:3}
+#music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:999px;border:1px solid var(--gold);background:#4e0710ed;color:var(--gold2);cursor:pointer;font:500 .72rem Cinzel,serif;letter-spacing:.07em;box-shadow:0 8px 20px #0008;opacity:0;pointer-events:none;transition:opacity .5s}
+body.ready #music{opacity:1;pointer-events:auto}
+#music svg{width:18px;height:18px}
+.bars rect{fill:var(--gold);transform-origin:50% 100%;transform-box:fill-box;animation:eq .9s ease-in-out infinite}
+.bars rect:nth-child(2){animation-delay:.2s}.bars rect:nth-child(3){animation-delay:.4s}
+#music.off .bars rect{animation:none;transform:scaleY(.25)}
+@keyframes eq{50%{transform:scaleY(.3)}}
+@media(max-width:420px){main{padding:1rem 9px 4rem}.sheet{padding:2.7rem 1.2rem}.date .side{min-width:5.2rem;font-size:.76rem}.date .day{font-size:3rem}.buttons{flex-direction:column;align-items:stretch;padding:0 12px}.btn{min-height:44px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#petals{display:none}}
+</style>
+</head>
+<body class="locked">
+<div id="cover" role="dialog" aria-label="Walima invitation cover">
+  <div class="door left"><span class="corner tl">❧</span><span class="corner bl">❧</span></div>
+  <div class="door right"><span class="corner tr">❧</span><span class="corner br">❧</span></div>
+  <div class="cover-face">
+    <div class="arch">
+      <div class="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+      <div class="wedding script goldtext">Walima Invitation</div>
+      <div class="person script">Ubaid ur Rehman</div>
+      <div class="when">7 NOVEMBER 2026 · SIALKOT</div>
+    </div>
+    <button class="seal" id="seal" aria-label="Open invitation">U</button>
+    <button class="tap" id="tapBtn">✧ &nbsp; TAP TO OPEN &nbsp; ✧</button>
+    <div class="soundnote">Sound on for the nasheed</div>
+  </div>
+</div>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<button id="music" class="off" aria-label="Play nasheed">
+  <svg viewBox="0 0 20 20" class="bars"><rect x="2" y="4" width="3" height="14"/><rect x="8.5" y="2" width="3" height="16"/><rect x="15" y="6" width="3" height="12"/></svg>
+  <span id="musicLabel">Play nasheed</span>
+</button>
+
+<main>
+  <article class="sheet" id="welcome">
+    <svg class="flor reveal" viewBox="0 0 150 46"><path d="M5 30 Q75 -5 145 30 M35 24q-5-16 8-15q7 9-8 15 M115 24q5-16-8-15q-7 9 8 15" fill="none" stroke="#d8b36a" stroke-width="1.2"/><circle cx="75" cy="15" r="6" fill="none" stroke="#f3dca0"/></svg>
+    <div class="ar bism reveal d1">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+    <p class="kicker caps reveal d2">YOU ARE CORDIALLY INVITED TO</p>
+    <h1 class="title script goldtext reveal d3">Walima Celebration</h1>
+    <h2 class="name script reveal d4">Ubaid ur Rehman</h2>
+    <p class="amp script goldtext reveal d5">&amp;</p>
+    <p class="reveal d5">With the blessings of Allah</p>
+    <svg class="rings reveal d6" viewBox="0 0 76 40"><circle cx="28" cy="20" r="15" fill="none" stroke="#d8b36a" stroke-width="2"/><circle cx="48" cy="20" r="15" fill="none" stroke="#f3dca0" stroke-width="2"/></svg>
+    <a class="scrollcue reveal d6" href="#event">SCROLL TO EXPLORE <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></a>
+  </article>
+
+  <article class="sheet" id="event">
+    <svg class="flor reveal" viewBox="0 0 150 46"><path d="M5 30 Q75 -5 145 30 M35 24q-5-16 8-15q7 9-8 15 M115 24q5-16-8-15q-7 9 8 15" fill="none" stroke="#d8b36a" stroke-width="1.2"/><circle cx="75" cy="15" r="6" fill="none" stroke="#f3dca0"/></svg>
+    <h2 class="event-title script goldtext reveal d1">Walima Reception</h2>
+    <div class="ar insha reveal d1">ان شاء الله</div>
+    <div class="date reveal d2"><span class="side" id="weekday">Saturday</span><strong class="day" id="day">07</strong><span class="side" id="monthyear">Nov. 2026</span></div>
+    <p class="time reveal d3">DINNER · 8:30 PM</p>
+    <p class="venue reveal d3">Bait-e-Ahmad</p>
+    <p class="address reveal d4">Street No. 2, Haider Town,<br>Defence Road, Sialkot</p>
+    <div class="buttons reveal d5">
+      <a class="btn" id="directions" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Bait-e-Ahmad%2C%20Street%20No.%202%2C%20Haider%20Town%2C%20Defence%20Road%2C%20Sialkot">⌖ &nbsp; GET DIRECTIONS</a>
+      <a class="btn outline" id="googleCalendar" target="_blank" rel="noopener" href="#">▣ &nbsp; SAVE THE DATE</a>
+      <button class="btn outline" id="downloadCalendar">＋ &nbsp; ADD TO CALENDAR</button>
+    </div>
+  </article>
+
+  <article class="sheet" id="countdownCard">
+    <svg class="flor reveal" viewBox="0 0 150 46"><path d="M5 30 Q75 -5 145 30 M35 24q-5-16 8-15q7 9-8 15 M115 24q5-16-8-15q-7 9 8 15" fill="none" stroke="#d8b36a" stroke-width="1.2"/><circle cx="75" cy="15" r="6" fill="none" stroke="#f3dca0"/></svg>
+    <p class="count-label caps reveal d1" id="countLabel">COUNTING DOWN TO THE WALIMA</p>
+    <div class="count reveal d2" id="count">
+      <div><strong id="days">–</strong><small>days</small></div>
+      <div><strong id="hours">–</strong><small>hours</small></div>
+      <div><strong id="minutes">–</strong><small>mins</small></div>
+      <div><strong id="seconds">–</strong><small>secs</small></div>
+    </div>
+    <p class="closing reveal d3">Your presence and prayers will mean a great deal to us. We look forward to celebrating this joyous occasion with you.</p>
+    <p class="jazak script reveal d4">JazakAllah Khair</p>
+    <p class="reveal d5">Ubaid ur Rehman</p>
+    <p class="reveal d5" style="font-size:.9rem;margin-top:.4rem">Son of Nisar Ahmed (Late)</p>
+    <div class="foot ar reveal d6">جزاكم الله خيرا</div>
+  </article>
+</main>
+
+<audio id="nasheed" src="nasheed.mp3" preload="none" loop></audio>
+<script>
+(() => {
+  // Update these details when the final event information is confirmed.
+  const EVENT = {
+    date: "2026-11-07",
+    time: "20:30",
+    title: "Walima of Ubaid ur Rehman",
+    venue: "Bait-e-Ahmad, Street No. 2, Haider Town, Defence Road, Sialkot"
+  };
+
+  const $ = id => document.getElementById(id);
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Reveal text and decorative borders as each invitation panel enters view.
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.16});
+  document.querySelectorAll(".reveal,.sheet").forEach(el => observer.observe(el));
+
+  // Open the two-panel invitation cover and start the nasheed after the tap.
+  const audio = $("nasheed");
+  const musicButton = $("music");
+  const musicLabel = $("musicLabel");
+  let wantsMusic = false;
+  let opened = false;
+
+  function setMusicUI(playing) {
+    musicButton.classList.toggle("off", !playing);
+    musicLabel.textContent = playing ? "Nasheed · On" : "Play nasheed";
+    musicButton.setAttribute("aria-label", playing ? "Pause nasheed" : "Play nasheed");
+  }
+  async function playMusic() {
+    wantsMusic = true;
+    try {
+      await audio.play();
+      setMusicUI(true);
+    } catch (error) {
+      setMusicUI(false);
+      musicLabel.textContent = "Tap for nasheed";
+    }
+  }
+  function pauseMusic() {
+    wantsMusic = false;
+    audio.pause();
+    setMusicUI(false);
+  }
+  musicButton.addEventListener("click", () => audio.paused ? playMusic() : pauseMusic());
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && wantsMusic && audio.paused) audio.play().catch(() => {});
+  });
+
+  function openInvitation() {
+    if (opened) return;
+    opened = true;
+    playMusic();
+    $("cover").classList.add("open");
+    setTimeout(() => {
+      document.body.classList.remove("locked");
+      document.body.classList.add("ready");
+      startPetals();
+      document.querySelectorAll(".reveal,.sheet").forEach(el => observer.observe(el));
+    }, 1250);
+  }
+  $("seal").addEventListener("click", openInvitation);
+  $("tapBtn").addEventListener("click", openInvitation);
+
+  // Event date display and countdown. The event time is Pakistan time (UTC+5).
+  const [year, month, day] = EVENT.date.split("-").map(Number);
+  const [hour, minute] = EVENT.time.split(":").map(Number);
+  const eventDate = new Date(year, month - 1, day, hour, minute);
+  const weekday = new Intl.DateTimeFormat("en", {weekday:"long"}).format(eventDate);
+  const monthName = new Intl.DateTimeFormat("en", {month:"short"}).format(eventDate);
+  $("weekday").textContent = weekday;
+  $("day").textContent = String(day).padStart(2, "0");
+  $("monthyear").textContent = `${monthName}. ${year}`;
+
+  function tick() {
+    const diff = eventDate.getTime() - Date.now();
+    if (diff <= 0) {
+      $("countLabel").textContent = "WITH GRATITUDE";
+      $("count").innerHTML = '<p class="today" style="grid-column:1/-1">Jazakum Allah khair for your prayers.</p>';
+      return;
+    }
+    const total = Math.floor(diff / 1000);
+    $("days").textContent = Math.floor(total / 86400);
+    $("hours").textContent = Math.floor(total % 86400 / 3600);
+    $("minutes").textContent = Math.floor(total % 3600 / 60);
+    $("seconds").textContent = total % 60;
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  // Google Maps directions.
+  $("directions").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(EVENT.venue);
+
+  // Google Calendar uses UTC timestamps; event time above is Pakistan local time (UTC+5).
+  function googleDate(date) {
+    const utc = new Date(date.getTime() - 5 * 60 * 60 * 1000);
+    return utc.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+  }
+  const eventEnd = new Date(eventDate.getTime() + 3 * 60 * 60 * 1000);
+  const gcal = new URL("https://calendar.google.com/calendar/render");
+  gcal.search = new URLSearchParams({
+    action:"TEMPLATE",
+    text:EVENT.title,
+    dates:googleDate(eventDate) + "/" + googleDate(eventEnd),
+    details:"You are warmly invited. Your presence and prayers will mean a great deal to us.",
+    location:EVENT.venue
+  });
+  $("googleCalendar").href = gcal.toString();
+
+  // Universal .ics calendar download for Apple Calendar and other calendar apps.
+  $("downloadCalendar").addEventListener("click", () => {
+    const stamp = value => value.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+    const escapeICS = value => String(value).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+    const ics = [
+      "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Walima Invitation//EN","CALSCALE:GREGORIAN",
+      "BEGIN:VEVENT","UID:walima-ubaid-ur-rehman@example.com",
+      "DTSTAMP:" + stamp(new Date()),
+      "DTSTART:" + stamp(new Date(eventDate.getTime() - 5*3600000)),
+      "DTEND:" + stamp(new Date(eventEnd.getTime() - 5*3600000)),
+      "SUMMARY:" + escapeICS(EVENT.title),
+      "LOCATION:" + escapeICS(EVENT.venue),
+      "DESCRIPTION:" + escapeICS("Your presence and prayers will mean a great deal to us."),
+      "END:VEVENT","END:VCALENDAR"
+    ].join("\r\n");
+    const blob = new Blob([ics], {type:"text/calendar;charset=utf-8"});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = "walima-invitation.ics";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  // Lightweight falling gold petals. Disabled for reduced-motion preference.
+  function startPetals() {
+    if (reducedMotion) return;
+    const canvas = $("petals"), ctx = canvas.getContext("2d");
+    const particles = [];
+    let width = 0, height = 0, dpr = 1;
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth; height = window.innerHeight;
+      canvas.width = width * dpr; canvas.height = height * dpr;
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+    resize();
+    window.addEventListener("resize", resize);
+    for (let i=0;i<17;i++) particles.push({
+      x:Math.random()*width, y:Math.random()*height,
+      r:2.5+Math.random()*3.5, speed:.25+Math.random()*.45,
+      angle:Math.random()*6, drift:.008+Math.random()*.012
+    });
+    function frame() {
+      ctx.clearRect(0,0,width,height);
+      particles.forEach(p => {
+        p.y += p.speed; p.angle += p.drift; p.x += Math.sin(p.angle)*.35;
+        if (p.y > height+12) {p.y=-12;p.x=Math.random()*width;}
+        ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.angle);
+        ctx.fillStyle="rgba(243,220,160,.58)";
+        ctx.beginPath();ctx.ellipse(0,0,p.r,p.r*.55,0,0,Math.PI*2);ctx.fill();ctx.restore();
+      });
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+})();
+</script>
+</body>
+</html>
